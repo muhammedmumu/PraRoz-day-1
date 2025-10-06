@@ -1,0 +1,387 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'sans-serif';
+}
+
+.header {
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.719)), url('./bg1.jpeg');
+    background-size: cover;
+    justify-content: center;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 3.125rem;
+}
+
+.logo {
+    width: 7.5rem;
+    cursor: pointer;
+    margin-left: 6.25rem;
+    padding-left: 1.25rem;
+}
+
+.logo h1 {
+    color: #ff7200;
+    font-family: 'Arial';
+
+    float: left;
+    padding-top: 0.625rem;
+    font-size: 2.25rem;
+    font-weight: 700;
+
+}
+
+.links {
+    width: 25rem;
+    float: left;
+    height: 4.375rem;
+
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.links li {
+    padding: 0 1.25rem;
+    list-style: none;
+    font-size: 0.875rem;
+    justify-content: center;
+    gap: 1.875rem;
+}
+
+.links li a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial;
+    font-size: 1.125rem;
+    font-weight: bold;
+}
+
+.links li a:hover {
+    color: #ff7200;
+    transition: .3s;
+}
+
+.inputs {
+    width: auto;
+    float: left;
+    justify-content: center;
+    align-items: center;
+    margin-right: 6.25rem;
+
+}
+
+.inside {
+    font-family: 'Times New Roman';
+    width: 12.5rem;
+    height: 2.5rem;
+    background: transparent;
+    border: 0.0625rem solid #ff7200;
+    margin-top: 0.8125rem;
+    font-size: 1rem;
+    color: white;
+    border-right: none;
+    float: left;
+    padding: 0.625rem;
+    border-bottom-left-radius: 0.3125rem;
+    border-top-left-radius: 0.3125rem;
+
+}
+
+::placeholder {
+    color: white;
+    font-family: 'Arial';
+}
+
+.btn {
+    width: 6.25rem;
+    height: 2.5rem;
+    background: #ff7200;
+    border: 0.125rem solid #ff7200;
+    margin-top: 0.8125rem;
+    font-size: 1rem;
+    color: white;
+    float: left;
+    cursor: pointer;
+    border-bottom-right-radius: 0.3125rem;
+    border-top-right-radius: 0.3125rem;
+}
+
+
+.middle {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 1.25rem;
+}
+
+.content,
+.description {
+    font-size: 1.2rem;
+    font-family: 'Arial';
+    line-height: 1.875rem;
+    padding-bottom: 1.5rem;
+    font-weight: 500;
+    color: white;
+}
+
+.content {
+    width: 50%;
+    padding-left: 1.25rem;
+    letter-spacing: 0.125rem;
+}
+
+.join {
+    height: 2.5rem;
+    width: 10rem;
+    font-weight: 400;
+    background: #ff7200;
+    border: 0.125rem solid #ff7200;
+    margin-top: 0.8125rem;
+    font-size: 1.5rem;
+    color: black;
+    float: left;
+    cursor: pointer;
+    font-family: ' Arial';
+}
+
+.content h1 {
+    font-size: 3.75rem;
+    font-weight: 700;
+    margin-top: 0.5625rem;
+    font-family: 'Times New Roman';
+    letter-spacing: 0.125rem;
+    line-height: 3.125rem;
+}
+
+.content span {
+    color: #ff7200;
+}
+
+.login h5 {
+    background-color: white;
+    color: #ff7200;
+    font-family: 'Arial';
+    font-size: 1.5625rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+    text-align: center;
+    border-radius: 0.625rem;
+    height: auto;
+    padding: 0.625rem;
+}
+
+.login {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    width: 26rem;
+    background: black;
+    border-radius: 0.625rem;
+    box-shadow: 0 0 0.625rem rgba(0, 0, 0, 0.1);
+    padding: 2.5rem;
+    color: white;
+}
+
+.in {
+    background-color: transparent;
+    border-bottom: 0.125rem solid #ff7200 !important;
+    border-color: transparent;
+    height: auto;
+    padding: 1.25rem;
+    margin-bottom: 0.625rem;
+    color: transparent;
+    font-family: 'Arial';
+    font-size: 1rem;
+    color: white;
+
+}
+
+
+
+.btns {
+    font-family: 'Arial';
+    margin-top: 1.25rem;
+    height: auto;
+    font-size: 1.5625rem;
+    font-weight: 400;
+    border: none;
+    cursor: pointer;
+    border-radius: 0.3125rem;
+    background-color: #ff7200;
+    padding: 0.625rem;
+}
+
+.login p {
+    font-family: 'Arial';
+    font-size: 1.25rem;
+    text-align: center;
+    margin-top: 1.25rem;
+}
+
+.login a {
+    color: #ff7200;
+    text-decoration: none;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 0.625rem;
+}
+
+.socials img {
+    width: 2.5rem;
+    height: 2.5rem;
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 0.3125rem;
+    filter: invert(100%);
+}
+
+.socials img:hover {
+    background-color: #ff7200;
+    transition: .3s;
+}
+
+
+
+
+/* Tablet and Small Desktop (up to 992px) */
+@media screen and (max-width: 992px) {
+    .nav {
+        margin: auto;
+    }
+
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+
+    .links li a {
+        font-size: 0.875rem;
+    }
+
+    .inputs {
+        width: 10rem;
+        display: flex;
+    }
+
+    .inside {
+        width: 7rem;
+        font-size: 0.875rem;
+    }
+
+    .btn {
+        width: 5rem;
+        font-size: 1rem;
+        padding: 0.2rem;
+    }
+
+    .middle {
+        margin: 3.125rem;
+        align-items: center;
+        height: 80vh;
+    }
+
+    .content h1 {
+        font-size: 2.5rem;
+        line-height: 2.5rem;
+    }
+
+    .login h5 {
+        font-size: 1.25rem;
+    }
+
+    .in {
+        font-size: 0.875rem;
+    }
+}
+
+/* Tablet (up to 768px) */
+@media screen and (max-width: 768px) {
+    .header {
+        height: auto !important;
+
+    }
+
+    .nav {
+        flex-direction: column !important;
+        margin-bottom: 1.875rem !important;
+    }
+
+    .logo {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: auto !important;
+    }
+
+    .links {
+        width: auto;
+        margin: 1.25rem 0;
+    }
+
+    ul {
+
+        gap: 1.25rem;
+        height: auto;
+    }
+
+    .inputs {
+        width: auto;
+        margin: 0;
+    }
+
+    .middle {
+        display: flex;
+        margin: 1.25rem;
+        gap: 3.125rem;
+    }
+
+    .content {
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+
+    .content h1 {
+        font-size: 2.5rem;
+        line-height: 2.5rem;
+    }
+
+    .login {
+        width: 100%;
+    }
+}
+
+/* Mobile (up to 500px) */
+@media screen and (max-width: 500px) {
+    .middle {
+        flex-direction: column !important;
+        justify-content: space-evenly !important;
+    }
+
+    .content {
+        width: 100% !important;
+        height: auto !important;
+        margin-bottom: 1.25rem !important;
+    }
+
+    .login {
+        width: 90% !important;
+        height: auto !important;
+    }
+}
